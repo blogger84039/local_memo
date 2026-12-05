@@ -10,8 +10,8 @@ html, body {
 
 header {
   width: 100%;
-  /* border-bottom: 1px solid black; */
-  box-shadow: 0 10px 10px 2px #d7d7d7;
+  border-bottom: 1px solid black;
+  /* box-shadow: 0 10px 10px 2px #d7d7d7; */
   font-size: 18px;
 }
 
