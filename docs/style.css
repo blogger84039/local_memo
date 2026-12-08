@@ -19,3 +19,15 @@ header h1 {
   margin: 0;
   padding: 0 10px 10px 10px;
 }
+
+textarea {
+  width: 100%;
+  border: none;
+  border-radius: 0;
+  resize: none;
+  box-sizing: border-box;
+}
+
+textarea:focus {
+  outline: none;
+}
