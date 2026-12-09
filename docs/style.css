@@ -26,12 +26,13 @@ header h1 {
 
 .tab_list input, a {
   margin: 0;
-  padding: 0 5px 0 5px;
 }
 
 .tab_list button {
+  width: 100%;
   background-color: white;
   border: none;
+  padding: 0;
   font-family: 'Noto Sans JP';
   font-size: 16px;
 }
