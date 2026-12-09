@@ -41,6 +41,11 @@ header h1 {
   display: none;
 }
 
+.tab_list a {
+  display: block;
+  width: 100%;
+}
+
 .open, .write {
   width: 100%;
   border: 1px solid gray;
