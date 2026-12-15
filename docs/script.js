@@ -28,7 +28,7 @@ document.querySelector("input").addEventListener("change", (e) => {
   reader.readAsText(result);
 
   reader.addEventListener("load", () => {
-    document.querySelector("textarea").textContent = reader.result;
+    document.querySelector("textarea").value = reader.result;
   })
 });
 
