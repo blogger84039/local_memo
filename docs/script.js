@@ -38,7 +38,7 @@ document.querySelector("textarea").addEventListener("input", () => {
 });
 
 document.querySelector("a").addEventListener("click", () => {
-  document.querySelector("dialog").show();
+  document.querySelector("dialog").showModal();
 });
 
 document.querySelector(".save_filename").addEventListener("click", () => {
