@@ -1,4 +1,5 @@
 html, body {
+  height: 100%;
   margin: 0;
 }
 
@@ -18,6 +19,11 @@ header {
 header h1 {
   margin: 0;
   padding: 0 10px 10px 10px;
+}
+
+main,
+.main_container {
+  height: 100%;
 }
 
 .tab_list {
@@ -59,8 +65,10 @@ header h1 {
 
 textarea {
   width: 100%;
+  height: 100%;
   border: none;
   border-radius: 0;
+  padding: 5px;
   resize: none;
   box-sizing: border-box;
 }

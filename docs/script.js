@@ -32,6 +32,11 @@ document.querySelector("input").addEventListener("change", (e) => {
   })
 });
 
+document.querySelector("textarea").addEventListener("input", () => {
+  const count = document.querySelector("textarea").value.split("\n");
+  document.querySelector("textarea").rows = count.length;
+});
+
 document.querySelector("a").addEventListener("click", () => {
   document.querySelector("dialog").show();
 });
