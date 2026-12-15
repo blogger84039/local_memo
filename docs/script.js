@@ -46,3 +46,7 @@ document.querySelector(".save_filename").addEventListener("click", () => {
   download_file(filename);
   document.querySelector("dialog").close();
 });
+
+document.querySelector(".cancel_button").addEventListener("click", () => {
+  document.querySelector("dialog").close();
+});
