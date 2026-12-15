@@ -23,11 +23,20 @@
             <input type="file"></input>
           </div>
           <div class="write">
-            <a>保存</a>
+            <a class="link_write">保存</a>
           </div>
         </div>
         <textarea rows="10" placeholder="メモを入力..."></textarea>
       </div>
+      <dialog id="dialog">
+        <div class="grid">
+          <label for="input_filename" class="label_input">ファイル名を入力</label>
+          <div class="input_group">
+            <input type="text" class="input_filename" id="input_filename" placeholder="買い物メモ">
+            <a class="save_filename">保存</a>
+          </div>
+        </div>
+      </dialog>
     </main>
 
     <script src="./script.js"></script>

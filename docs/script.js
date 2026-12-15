@@ -1,5 +1,21 @@
 'use strict';
 
+const download_link = document.querySelector("a");
+const textarea = document.querySelector("textarea");
+
+let filename;
+
+const download_file = (filename) => {
+  const file_content = new Blob([textarea.value], { type: "text/plain" });
+  const file_content_url = URL.createObjectURL(file_content);
+
+  download_link.href = file_content_url;
+  download_link.download = filename;
+  download_link.click();
+
+  URL.revokeObjectURL(file_content_url);
+}
+
 document.querySelector("button").addEventListener("click", () => {
   console.log("Clicked!");
   document.querySelector("input").click();
@@ -14,4 +30,14 @@ document.querySelector("input").addEventListener("change", (e) => {
   reader.addEventListener("load", () => {
     document.querySelector("textarea").textContent = reader.result;
   })
+});
+
+document.querySelector("a").addEventListener("click", () => {
+  document.querySelector("dialog").show();
+});
+
+document.querySelector(".save_filename").addEventListener("click", () => {
+  (document.querySelector("#input_filename").value == (undefined || null || "")) ? filename = "テキスト" : filename = document.querySelector("#input_filename").value;
+  download_file(filename);
+  document.querySelector("dialog").close();
 });

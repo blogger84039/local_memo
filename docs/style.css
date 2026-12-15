@@ -52,6 +52,11 @@ header h1 {
   text-align: center;
 }
 
+.link_write {
+  color: black;
+  text-decoration: none;
+}
+
 textarea {
   width: 100%;
   border: none;
@@ -62,4 +67,39 @@ textarea {
 
 textarea:focus {
   outline: none;
+}
+
+dialog {
+  border: 1px solid black;
+  border-radius: 4px;
+}
+
+.grid {
+  display: grid;
+}
+
+.label_input {
+  margin-bottom: 5px;
+}
+
+.input_group {
+  height: 20px;
+}
+
+.input_filename {
+  padding: 2px;
+}
+
+.save_filename {
+  border: none;
+  border-radius: 4px;
+  padding: 2px 8px;
+  background-color: #6495ed;
+  color: white;
+}
+
+.input_filename,
+.save_filename {
+  height: 100%;
+  vertical-align: middle;
 }
