@@ -9,10 +9,13 @@ const download_file = (filename) => {
   const file_content = new Blob([textarea.value], { type: "text/plain" });
   const file_content_url = URL.createObjectURL(file_content);
 
+  const download_link = document.createElement("a");
+
   download_link.href = file_content_url;
   download_link.download = filename;
   download_link.click();
 
+  download_link.removte();
   URL.revokeObjectURL(file_content_url);
 }
 
@@ -37,14 +40,14 @@ document.querySelector("textarea").addEventListener("input", () => {
   document.querySelector("textarea").rows = count.length;
 });
 
-document.querySelector("a").addEventListener("click", () => {
+document.querySelector(".link_write").addEventListener("click", () => {
   document.querySelector("dialog").showModal();
 });
 
 document.querySelector(".save_filename").addEventListener("click", () => {
   (document.querySelector("#input_filename").value == (undefined || null || "")) ? filename = "テキスト" : filename = document.querySelector("#input_filename").value;
-  download_file(filename);
   document.querySelector("dialog").close();
+  download_file(filename);
 });
 
 document.querySelector(".cancel_button").addEventListener("click", () => {
