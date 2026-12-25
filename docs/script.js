@@ -52,7 +52,7 @@ const download_file = (filename) => {
   download_link.download = filename;
   download_link.click();
 
-  download_link.removte();
+  download_link.remove();
   URL.revokeObjectURL(file_content_url);
 }
 
