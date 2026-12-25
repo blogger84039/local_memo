@@ -58,7 +58,3 @@ const download_file = (filename) => {
 }
 
 init();
-
-if ("showOpenFilePicker" in self) {
-  console.log("taiou!");
-}
