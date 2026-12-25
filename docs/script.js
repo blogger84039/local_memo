@@ -7,7 +7,6 @@ let filename;
 
 const init = () => {
   document.querySelector("button").addEventListener("click", () => {
-    console.log("Clicked!");
     document.querySelector("input").click();
   });
 
