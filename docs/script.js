@@ -12,15 +12,14 @@ const init = () => {
   });
 
   document.querySelector("input").addEventListener("change", (e) => {
-    window.showOpenFilePicker();
-    // const result = e.target.files[0];
+    const result = e.target.files[0];
 
-    // const reader = new FileReader();
-    // reader.readAsText(result);
+    const reader = new FileReader();
+    reader.readAsText(result);
 
-    // reader.addEventListener("load", () => {
-    //   document.querySelector("textarea").value = reader.result;
-    // })
+    reader.addEventListener("load", () => {
+      document.querySelector("textarea").value = reader.result;
+    })
   });
 
   document.querySelector("textarea").addEventListener("input", () => {
